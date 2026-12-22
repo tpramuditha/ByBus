@@ -2,15 +2,6 @@
 A Web-Based Bus Reservation and Management System
 ByBus is a web-based bus booking platform designed to simplify bus reservations and administrative operations. It allows passengers to search for available buses, view schedules, reserve seats, and track their booking history. Administrators can manage users, buses, timetables, and reservations through a centralized dashboard.
 ________________________________________
-📸 Project Preview
-
-
-
-
-
-
-
-________________________________________
 ✨ Key Features
 👤 Passenger Features
 •	User Registration and Login
@@ -90,7 +81,7 @@ Make sure you have installed:
 •	Maven
 •	Git
 1. Clone the Repository
-git clone https://github.com/tpramuditha/By-Bus.git
+git clone https://github.com/tpramuditha/ByBus.git
 2. Open the Project
 Open the cloned project using IntelliJ IDEA.
 3. Configure the Database
